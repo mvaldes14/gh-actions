@@ -64,4 +64,5 @@ jobs:
           config.model: "bedrock/qwen.qwen3-coder-next"
           config.fallback_models: '[]'
           pr_description.enable_pr_diagram: "false"
+          pr_description.enable_semantic_files_types: "false"
           github_action_config.pr_actions: '["opened", "reopened", "ready_for_review", "synchronize", "review_requested"]'
